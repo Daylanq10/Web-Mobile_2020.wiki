@@ -2,6 +2,8 @@ In this ICP I have downloaded WebStorm and shown understanding of GitHub.  The c
 
 Panopto recording - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=49d50340-0e5f-4393-b84e-abd6000c3742
 
+(I could not figure out the caption portion of Panopto this time. I will figure it out)
+
 ![attempt_1](https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/creation%20copy.jpg)
 
 ![attempt_4](https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/html-1%20copy.jpg)
