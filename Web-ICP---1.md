@@ -11,3 +11,5 @@ Panopto recording - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id
 ![attempt_3](https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/forked%20copy.jpg)
 
 ![attempt_2](https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/branch-pull%20copy.jpg)
+
+![attempt_5](https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/issue%20copy.jpg)
