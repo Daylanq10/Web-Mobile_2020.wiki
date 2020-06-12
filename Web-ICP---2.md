@@ -1,5 +1,7 @@
 For this ICP we went over some basic formatting and syntax with both HTML and CSS
 
+Panopto - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a55d96c9-247d-438a-abac-abd80047dd8a
+
 In the first problem we had to create our own HTML page and populate it with headers, paragraphs, list, images, and a video.  This showed a basic understanding of what you can do with a basic HTML file.
 
 ![image_1](https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/ICP_2.1.png)
