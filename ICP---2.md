@@ -1,0 +1,9 @@
+For this ICP we went over some basic formatting and syntax with both HTML and CSS
+
+In the first problem we had to create our own HTML page and populate it with headers, paragraphs, list, images, and a video.  This showed a basic understanding of what you can do with a basic HTML file.
+
+
+
+In the second problem we were suppose to add a notification bell and a user profile photo to the Google homepage.  I unfortunately had a lot of issues and for some reason could not get this done in time. There was something about the structure of the page that was overwhelming to me as today is my first day with HTML and CSS.  This is something I will practice on and further my understanding.
+
+The third problem we had to create a grid made of 3x3 boxes that were centered on the screen with different colors.  I thought this was fun for some reason and this seemed to help me feel confident with the combination of using HTML and CSS.
