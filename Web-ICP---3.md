@@ -5,3 +5,7 @@ For ICP-3 we went over the use of bootstrap within our HTML files and then learn
 ![image_1](https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/bootcamp.jpg)
 
 ![image_2](https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/bootcamp1.jpg)
+
+2. For the second problem we had to create a JavaScript file that played a game of Rock Paper Scissors with the computer.  It showed us the basics of JavaScript as I had to create a function, generate a random number, and take in user input, as well as work if statements.  I had a little bit of difficulty as I planned on creating a UI that allowed the user to push a button to pick their choice but ran into a lot of trouble so I left it as the type in user input.
+
+![image_3](https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/RPS.jpg)
