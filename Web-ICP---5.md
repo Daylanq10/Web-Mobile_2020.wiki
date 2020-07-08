@@ -1,7 +1,7 @@
 
 For ICP-5 we learned how to create an angular project using the angular cli and how to use TypeScript files.
 
-Video – 
+Video – https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d0f96b1d-9c0e-48bf-8772-abe5000f676e
 
 1.	For the first part of the ICP we had to create a to-do list application using Angular elements.  With the template of the project all we had left to do was add the logic to the typescript file and edit the UI in the HTML file.  I created a list of items to store each task and a task variable.  From there I created a function to add a task to the list and then another function to delete and item from the list of tasks.  I then spent a lot of time trying to create a pretty UI in the HTML file and allowed the user to type in something to add to the list that goes through the “addToList” function which is later looped through to output the tasks available.  The “deletetask” function basically pops the task out of the list of tasks.
 
