@@ -8,7 +8,7 @@ To start I created a second view for a summary page that would allow me to go be
 
 <a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile-2Order.jpg" align="left" width="50%" ></a>
 
-![image-2](https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile-2Email.jpg)
+<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile-2Email.jpg" align="left" width="50%" ></a>
 
-![image-3](https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile-2Summary.jpg)
+<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile-2Summary.jpg" align="left" width="50%" ></a>
 
