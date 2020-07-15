@@ -18,8 +18,8 @@ Then with the string of all the extracted data from the GET request, I turned th
 
 The list items of earthquakes are then used in a list view to display the general information about the individual earthquakes and allow for one to be clicked on using the adapter provided for me.
 
-<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/mobile-3/Mobile-3-listview.jpg" align="left" width="49%" ></a>
-<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/mobile-3/mobile-3-site.jpg" align="left" width="49%" ></a>
+<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/mobile-3/Mobile-3-listview.jpg" align="left" width="50%" ></a>
+<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/mobile-3/mobile-3-site.jpg" width="50%" ></a>
 
 The last task of the to-do items was to create and Intent to allow the url of the earthquakes be turned into uri and and then start the activity when one of the list items of earthquakes is clicked on. 
 
