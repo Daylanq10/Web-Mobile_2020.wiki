@@ -1,5 +1,7 @@
 For this ICP we were given some starter code that we had to manipulate with the use of RESTful api and intent uses
 
+video - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=848d7896-0fd0-4423-8c04-abf900508713
+
 In the starter code we were given 5 to-do task.
 
 The task I started with was allowing the use of the internet in the manifest.
@@ -16,9 +18,8 @@ Then with the string of all the extracted data from the GET request, I turned th
 
 The list items of earthquakes are then used in a list view to display the general information about the individual earthquakes and allow for one to be clicked on using the adapter provided for me.
 
-<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/mobile-3/Mobile-3-listview.jpg" align="left" width="50%" ></a>
-<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/mobile-3/mobile-3-site.jpg" align="left" width="50%" ></a>
-
+<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/mobile-3/Mobile-3-listview.jpg" align="left" width="49%" ></a>
+<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/mobile-3/mobile-3-site.jpg" align="left" width="49%" ></a>
 
 The last task of the to-do items was to create and Intent to allow the url of the earthquakes be turned into uri and and then start the activity when one of the list items of earthquakes is clicked on. 
 
