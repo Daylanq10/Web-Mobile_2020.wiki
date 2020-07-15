@@ -1,6 +1,6 @@
 For the Mobile ICP-2 we worked through Android Studio and became familiar with layouts, views, and intents.
 
-video - 
+video - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=1e6c981d-189a-47ee-bb50-abf40050143d
 
 In the ICP we were told to work with a half made coffee order app and convert it into a pizza ordering app.
 
