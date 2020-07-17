@@ -1,5 +1,7 @@
 For this ICP we learned how to use hardware on android devices through android studio
 
+video - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=fb0c709f-751b-4524-8bf5-abfb01560797
+
 To start we were given starter code that included a home page with four buttons that would take us to four different activities.  The activities were unfinished so we had to create the java code to get these actives to run.  We were granted access to the hardware features through the manifest.
 
 1. The first one I worked on was the google map function that was to use a current location feature of the android device. We had the google maps function already set up in our layout with the api key in our strings, so all we had to do was activate the location service.  I got rid of a decent amount of the given code and just wanted to use a fetchlocation function along with an onmapready function and a function to get permission to make it more simple for me to understand.  I used the fetchlocation function to access the current location and then used the onmapready function to implement the latitude and longitude of my location for the map to use.
