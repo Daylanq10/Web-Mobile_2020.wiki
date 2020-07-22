@@ -1,0 +1,14 @@
+For this ICP we worked with SQLite and Firebase databases
+
+video - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=73050670-42d7-4662-8214-ac00016f82e6
+
+1. To start we were given an application that worked with SQLite to place Employers and corresponding Employees into the database. On the main activity page you are given the options of Employer or Employee. If employer is picked you get to create a company to be placed in the database where it can be viewed.  From there we were told to create the Edit and Delete functions of the CRUD application.  If the Employee activity is engaged then you are placed in a layout where you can create your employee and assign that employee to a created company where you can view all of the entered Employees information, along with its parent company.  From there we were told to finish the Edit and Delete functions of the CRUD application again. 
+
+I have not struggled so hard with anything in my life. I am not sure if I completely understand the usage of the SQLite Database. When working with a database in a web development environment, it seemed a lot easier as all it took was essentially update and delete functions to maneuver things between the database. In the mobile development standpoint, the use of the cursor was complicated to me and there seemed to be a lot of middle components needed to communicate to the database.  In a lot of attempts I thought I had finished the delete portion, but in the end I realized I had only reset the View. Eventually, I ended up accidentally deleting the database table to see what would happen and could not reset the table.
+
+2. The second application we were given used a Firebase database which ditches the sql aspects and uses JSON to store the data. As far as the concept of Firebase goes I really like the idea. A cloud database that uses JSON to increase speed of communication is impressive. In our web database ICP I used the cloud version of Mongodb and thought it was easy. To get Firebase to work, you are suppose to add it to your build, give access in the dependency, then give authority to the user.
+
+Due to my complications with the first problem I did not approach the second problem. However, we were given a user login page where we could create an account and store a profile picture with it. From there we were to finish the CRUD application and allow for a user to reset their password.  In Firebase the CRUD applications appear to look simpler than sqlite where it seems they are just single functions to implement what is desired.
+
+I realize there are no pictures attached to this wiki, Since I did not complete it I left them out. The issues I talked through can be found in the attached video. It is a short video just showing what I attempted and my issues throughout the ICP.
+
