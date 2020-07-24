@@ -1,6 +1,6 @@
 For this ICP we worked with speech to text and text to speech in android applications
 
-video - 
+video - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=930f2e94-f26d-4b9a-981c-ac02000ff348
 
 We were given a partially completed application that we were to alter to fully allow speech commands and return responses
 
