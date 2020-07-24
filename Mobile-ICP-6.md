@@ -16,7 +16,7 @@ We were given a partially completed application that we were to alter to fully a
 
 <a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_6-images/Mobile_6meds%20copy.jpg" width="30%" ></a>
 
-<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_6-images/Mobile_6assist%20copy.jpg" width="30%" ></a>
+<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_6-images/Mobile_6assist%20copy.jpg" align="left" width="30%" ></a>
 
 <a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_6-images/Mobile_6time%20copy.jpg" width="30%" ></a>
 
