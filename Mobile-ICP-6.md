@@ -11,3 +11,13 @@ We were given a partially completed application that we were to alter to fully a
 3. The third thing I did was allow for a TextView to be presented with a corresponding response that the application is speaking 
 
 4. The last thing to do was to have the application respond with certain answers if a certain thing is said. To do that I waited for key phrases to be received and then would have the app respond with prewritten messages all inside an 'if' 'else if' statement.
+
+<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_6-images/Mobile_6name%20copy.jpg" width="30%" ></a>
+
+<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_6-images/Mobile_6meds%20copy.jpg" width="30%" ></a>
+
+<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_6-images/Mobile_6assist%20copy.jpg" width="30%" ></a>
+
+<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_6-images/Mobile_6time%20copy.jpg" width="30%" ></a>
+
+
