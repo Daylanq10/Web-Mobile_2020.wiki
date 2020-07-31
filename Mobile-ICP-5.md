@@ -6,9 +6,9 @@ video - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=73050670-42
 
 <a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_5/save%20copy.jpg" align="left" width="30%" ></a>
 
-<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_5/update%20copy.jpg" width="30%" ></a>
+<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_5/update%20copy.jpg" align="left" width="30%" ></a>
 
-<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_5/deleted%20copy.jpg" align="right" width="30%" ></a>
+<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_5/deleted%20copy.jpg" width="30%" ></a>
 
 2. The second application we were given used a Firebase database which ditches the sql aspects and uses JSON to store the data. As far as the concept of Firebase goes I really like the idea. A cloud database that uses JSON to increase speed of communication is impressive. In our web database ICP I used the cloud version of Mongodb and thought it was easy. To get Firebase to work, you are suppose to add it to your build, give access in the dependency, then give authority to the user.
 
