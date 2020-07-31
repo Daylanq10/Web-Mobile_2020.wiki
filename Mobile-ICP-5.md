@@ -4,7 +4,7 @@ video - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=73050670-42
 
 1. To start we were given an application that worked with SQLite to place Employers and corresponding Employees into the database. On the main activity page you are given the options of Employer or Employee. If employer is picked you get to create a company to be placed in the database where it can be viewed.  From there we were told to create the Edit and Delete functions of the CRUD application.  If the Employee activity is engaged then you are placed in a layout where you can create your employee and assign that employee to a created company where you can view all of the entered Employees information, along with its parent company.  From there we were told to finish the Edit and Delete functions of the CRUD application again. 
 
-<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_5/save%20copy.jpg" width="30%" ></a>
+<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_5/save%20copy.jpg" align="left" width="30%" ></a>
 
 <a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/Mobile_5/update%20copy.jpg" width="30%" ></a>
 
